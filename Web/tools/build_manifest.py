@@ -163,7 +163,7 @@ MUSIC = [
     # Dinner, the toast, Parga by night.
     {"file": "Giorgos Dalaras & Choir - Fragosyriani", "yt": "SdWC2Zi-Brg", "clip": (46.9, 247.2), "title": "Fragosyriani", "artist": "Giorgos Dalaras & choir", "at": "DSCF9480", "name": "fragosyriani"},
     # The owner's own replacement recording; its first 13 s are almost silent, so it joins as the intro swells.
-    {"file": "Einayim Sheli", "yt": "", "clip": (13, 319), "title": "Einayim Sheli", "artist": "", "at": "leg-5", "name": "einayim-sheli-2"},
+    {"file": "Einayim Sheli", "yt": "", "clip": (13, 319), "title": "Einayim Sheli", "artist": "Yehuda Poliker", "at": "leg-5", "name": "einayim-sheli-2"},
     {"file": "Giorgos Dalaras - S'Agapo", "yt": "Pekn_PQ6Ikg", "clip": (72.4, 314), "title": "S'Agapo", "artist": "Giorgos Dalaras", "at": "IMG_1448", "name": "sagapo"},
 ]
 
