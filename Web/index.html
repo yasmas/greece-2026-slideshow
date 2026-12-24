@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Greece">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <meta name="theme-color" content="#0b2447">
+  <meta name="description" content="Greece, summer 2026: Athens, Meteora, Metsovo, Ioannina, Parga, Sivota, Preveza and Lefkada.">
+  <title>Greece · Avi at 80</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="fonts.css?v=58">
+  <link rel="stylesheet" href="style.css?v=58">
+  <script defer src="manifest.js?v=58"></script>
+  <script defer src="playback_plan.js?v=58"></script>
+  <script defer src="app.js?v=58"></script>
+</head>
+<body>
+  <div class="app-shell is-paused">
+    <header class="masthead">
+      <div class="brand">
+        <svg class="sun" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34V12h22v16H14v-9h7" fill="none" stroke="#e8b84a" stroke-width="3.4"/></svg>
+        <span class="brand-text"><b>GREECE</b><i>Avi at 80</i></span>
+      </div>
+      <nav class="chapter-nav" id="chapterNav" aria-label="Chapters"></nav>
+    </header>
+
+    <main class="theater" id="theater" aria-label="Greece slideshow">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="launch-controls" id="launchControls">
+        <div class="mode-chooser" id="modeChooser" role="group" aria-label="Choose slideshow length">
+          <button id="quickMode" type="button" aria-pressed="false"><b>QUICK SHOW</b><small id="quickSummary"></small></button>
+          <button id="fullMode" type="button" aria-pressed="true"><b>FULL SHOW</b><small id="fullSummary"></small></button>
+        </div>
+      </div>
+      <div class="loading-note" id="loadingNote" hidden>Loading…</div>
+    </main>
+
+    <footer class="control-desk">
+      <div class="travel-meta"><span class="eyebrow" id="chapterKicker">GREECE · SUMMER 2026</span><strong id="chapterName">Greece</strong><span id="frameDate">JUNE – JULY 2026</span></div>
+      <div class="transport">
+        <div class="transport-main">
+          <button id="prevBtn" class="icon-btn" type="button" aria-label="Previous slide" title="Previous · ←">‹</button>
+          <button id="playBtn" class="play-btn" type="button" aria-label="Play slideshow" title="Play or pause · Space"><span id="playIcon">▶</span></button>
+          <button id="nextBtn" class="icon-btn" type="button" aria-label="Next slide" title="Next · →">›</button>
+        </div>
+        <button id="progress" class="progress-track" type="button" aria-label="Jump through the slideshow"><span id="progressFill"></span><span id="progressMarker"></span></button>
+        <div class="frame-count"><span id="frameCurrent">001</span><i>/</i><span id="frameTotal">000</span></div>
+      </div>
+      <div class="utility">
+        <button id="modeBtn" type="button" title="Switch show length while paused" aria-label="Switch to quick slideshow">FULL</button>
+        <button id="albumBtn" type="button" title="Album · A">ALBUM</button>
+        <button id="musicBtn" type="button" title="Toggle sound · M" aria-label="Mute sound">♫ <span id="musicState">ON</span></button>
+        <button id="fullscreenBtn" type="button" title="Fullscreen · F" aria-label="Enter fullscreen">⛶</button>
+      </div>
+    </footer>
+    <div class="track-credit" id="trackCredit" aria-live="polite"></div>
+  </div>
+
+  <section class="album" id="album" hidden aria-label="Album">
+    <nav class="album-rail">
+      <div class="album-head"><span>ALBUM</span><button id="albumClose" type="button" aria-label="Close album">×</button></div>
+      <div class="album-chapters" id="albumChapters"></div>
+      <label class="album-filter"><input type="checkbox" id="albumAll"> Include every frame (2★)</label>
+    </nav>
+    <div class="album-main" id="albumMain">
+      <header class="album-title" id="albumTitle"></header>
+      <div class="album-grid" id="albumGrid"></div>
+    </div>
+    <div class="lightbox" id="lightbox" hidden>
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-bar">
+        <button id="lbPrev" type="button" aria-label="Previous">‹</button>
+        <span id="lbLabel"></span>
+        <button id="lbNext" type="button" aria-label="Next">›</button>
+        <button id="lbPlay" type="button" class="lb-play">▶ PLAY SHOW FROM HERE</button>
+        <button id="lbClose" type="button" aria-label="Close">×</button>
+      </div>
+    </div>
+  </section>
+
+  <audio id="musicAudio" preload="auto"></audio>
+  <audio id="nextMusicAudio" preload="auto"></audio>
+  <noscript><div class="noscript">Please enable JavaScript to play the Greece slideshow.</div></noscript>
+</body>
+</html>
